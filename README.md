@@ -1,1 +1,29 @@
-# data-analyst-journey
+# Wondu Kelbessa — Data Analyst Journey
+
+Research scientist and data analyst with a background in public health, laboratory science, and 7+ years of teaching Animal Sciences and Statistics. BS and MS from Hawassa University, postgraduate diploma from Lincoln University (New Zealand), 4 peer-reviewed publications.
+
+**Core skills:** Python, SQL, SPSS, SAS, R, Excel
+**Now learning:** Tableau, Power BI
+
+## Progress Tracker
+
+| Skill | Status | Proof |
+|---|---|---|
+| SQL | ✅ Experienced | Projects coming |
+| Python | ✅ Experienced | Projects coming |
+| Excel | 🔄 Refreshing | Alex The Analyst series |
+| Tableau | 🔄 In progress | Dashboard coming |
+| Power BI | 📋 Planned | Microsoft Learn path |
+
+## Projects
+- 🏥 Public health dashboard (Tableau) — in progress
+- 📊 SQL data exploration — planned
+- 🐍 Python analysis with real health data — planned
+
+## Learning Log
+- **Dec 14, 2026** — Day 1: Created this repo. Started Alex The Analyst's Tableau series. Downloaded practice dataset.
+
+## About Me
+I turn health and science data into clear decisions. My edge: domain expertise in healthcare and research,  plus the analyst toolkit. Open to data analyst roles in Oregon, San Antonio, and remote (U.S. citizen, eligible to obtain a security clearance).
+ 
+📫 LinkedIn: https://www.linkedin.com/in/wondumk/
