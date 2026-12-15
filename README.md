@@ -21,7 +21,7 @@ Research scientist and data analyst with a background in public health, laborato
 - 🐍 Python analysis with real health data — planned
 
 ## Learning Log
-- **Dec 14, 2026** — Day 1: Created this repo. Started Alex The Analyst's Tableau series. Downloaded practice dataset.
+- - **Dec 14, 2026** — Day 1: Created this repo. Installed Tableau Public. Connected my first dataset and built my first bar chart (employees by gender) with color. Started Alex The Analyst's Tableau series.
 
 ## About Me
 I turn health and science data into clear decisions. My edge: domain expertise in healthcare and research,  plus the analyst toolkit. Open to data analyst roles in Oregon, San Antonio, and remote (U.S. citizen, eligible to obtain a security clearance).
