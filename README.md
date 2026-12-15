@@ -22,6 +22,7 @@ Research scientist and data analyst with a background in public health, laborato
 
 ## Learning Log
 - - **Dec 14, 2026** — Day 1: Created this repo. Installed Tableau Public. Connected my first dataset and built my first bar chart (employees by gender) with color. Started Alex The Analyst's Tableau series.
+-- - **Dec 15, 2026** — Day 2: Built average-age-by-gender chart (changed SUM to AVG). Learned copy-vs-move drag and why stacking averages misleads. Created my first calculated field (Age Group: Under 35 vs 35 and Over) and charted it: 2 vs 8 employees.
 
 ## About Me
 I turn health and science data into clear decisions. My edge: domain expertise in healthcare and research,  plus the analyst toolkit. Open to data analyst roles in Oregon, San Antonio, and remote (U.S. citizen, eligible to obtain a security clearance).
