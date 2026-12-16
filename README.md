@@ -34,6 +34,8 @@ Research scientist and data analyst with a background in public health, laborato
 - **Dec 15, 2026** — Day 4: Gender filter, Age Cutoff parameter (40: 7 under / 3 over), Percent of Total table calculation with labels (30% / 70%).
 - <img width="1399" height="834" alt="Screenshot 2026-12-15 at 10 59 27 PM" src="https://github.com/user-attachments/assets/1f7e2c7c-e2e5-463c-81c9-e63c749933f4" />
 
+"Tableau Day 4 ✅ Filter, parameter, percent of total, average line, dashboard action. Building in public, one day at a time. Dashboard: https://public.tableau.com/app/profile/wondu.kelbessa/viz/TableauDay1-FirstChart/Dashboard1a #DataAnalytics #Tableau #BuildInPublic"
+
 
 ## About Me
 I turn health and science data into clear decisions. My edge: domain expertise in healthcare and research,  plus the analyst toolkit. Open to data analyst roles in Oregon, San Antonio, and remote (U.S. citizen, eligible to obtain a security clearance).
