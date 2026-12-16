@@ -28,6 +28,8 @@ Research scientist and data analyst with a background in public health, laborato
  
   - <img width="2400" height="1350" alt="employe dashboard" src="https://github.com/user-attachments/assets/4e5087f7-9637-43a0-8368-65228ffbf5a8" />
 
+  - **Dec 15, 2026** — Day 4: Employee Gender filter (Show Filter, tested Female-only) and Age Cutoff parameter connected to Age Group calculation (cutoff 40: 7 under, 3 over).
+<img width="2379" height="1295" alt="tabu today" src="https://github.com/user-attachments/assets/ad9ee4c9-bcbe-4f8b-9cdd-957dba58320b" />
 
 ## About Me
 I turn health and science data into clear decisions. My edge: domain expertise in healthcare and research,  plus the analyst toolkit. Open to data analyst roles in Oregon, San Antonio, and remote (U.S. citizen, eligible to obtain a security clearance).
